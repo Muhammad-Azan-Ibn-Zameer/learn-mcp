@@ -11,7 +11,7 @@
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Pending | |
+| 1. Git and GitHub | Yes |None, passed the test|
 | 2. The terminal | Yes | None, passed the test |
 | 3. Reading TypeScript | Yes | None, passed the test |
 | 4. HTTP, JSON and APIs | Yes | None, passed the test |
